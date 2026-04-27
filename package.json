@@ -1,0 +1,17 @@
+{
+  "name": "special-days-app",
+  "version": "1.0.0",
+  "description": "你的应用已经是 PWA 了！可以直接在手机浏览器中使用：",
+  "main": "sw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^8.3.1",
+    "@capacitor/cli": "^8.3.1",
+    "@capacitor/core": "^8.3.1"
+  }
+}

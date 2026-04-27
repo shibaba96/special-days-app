@@ -1,0 +1,8 @@
+{
+  "appId": "com.specialdays.app",
+  "appName": "特殊日子",
+  "webDir": "public",
+  "android": {
+    "backgroundColor": "#0f0c29"
+  }
+}
